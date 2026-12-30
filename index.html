@@ -249,8 +249,12 @@
       background: var(--dark-card); border: 1px solid rgba(225, 6, 0, 0.2);
       border-radius: var(--radius); padding: 1.1rem; margin-top: 0.4rem;
     }
-    .hours-box p { font-size: 0.9rem; color: var(--gray); }
-    .hours-box strong { color: var(--white); }
+    .hours-list { display: grid; gap: 0.35rem; }
+    .hours-list p {
+      display: flex; justify-content: space-between; gap: 1rem;
+      font-size: 0.84rem; color: var(--gray);
+    }
+    .hours-list strong { color: var(--white); font-weight: 500; white-space: nowrap; }
       width: 100%; background: rgba(255,255,255,0.05);
       border: 1px solid rgba(255,255,255,0.1); border-radius: 6px;
       padding: 0.7rem 0.95rem; color: var(--white);
@@ -522,7 +526,15 @@
           </div>
           <div class="hours-box">
             <h4 style="margin-bottom:0.4rem;color:var(--gray);font-size:0.78rem;text-transform:uppercase;letter-spacing:1px;" data-i18n="contact_hours">Horaires</h4>
-            <p><strong data-i18n="hours_days">Tous les jours</strong> : <span data-i18n="hours_time">08h00 – 18h00</span></p>
+            <div class="hours-list">
+              <p><span data-i18n="day_monday">Lundi</span><strong>09:00–17:00</strong></p>
+              <p><span data-i18n="day_tuesday">Mardi</span><strong>09:00–17:00</strong></p>
+              <p><span data-i18n="day_wednesday">Mercredi</span><strong>09:00–17:00</strong></p>
+              <p><span data-i18n="day_thursday">Jeudi</span><strong>09:00–13:30</strong></p>
+              <p><span data-i18n="day_friday">Vendredi</span><strong data-i18n="day_closed">Fermé</strong></p>
+              <p><span data-i18n="day_saturday">Samedi</span><strong>09:00–17:00</strong></p>
+              <p><span data-i18n="day_sunday">Dimanche</span><strong>09:00–17:00</strong></p>
+            </div>
           </div>
         </div>
       </div>
@@ -656,7 +668,9 @@
         prod8: 'Équipement', prod8_desc: 'Outils et équipements pour l\'entretien auto',
         contact_sub: 'Restons en contact', contact_title: 'Contact',
         contact_phone: 'Téléphone / WhatsApp', contact_email: 'Email', contact_address: 'Adresse',
-        contact_hours: 'Horaires', hours_days: 'Tous les jours', hours_time: '08h00 – 18h00',
+        contact_hours: 'Horaires', day_monday: 'Lundi', day_tuesday: 'Mardi', day_wednesday: 'Mercredi',
+        day_thursday: 'Jeudi', day_friday: 'Vendredi', day_saturday: 'Samedi', day_sunday: 'Dimanche',
+        day_closed: 'Fermé',
         open_maps: 'Ouvrir dans Google Maps →', social_sub: 'Restez connectés', social_title: 'Suivez-nous',
         footer_desc: 'Huiles, filtres, batteries et équipements auto à Tlemcen.',
         footer_links: 'Liens', footer_contact: 'Contact', footer_rights: 'Tous droits réservés.',
@@ -680,7 +694,9 @@
         prod8: 'المعدات', prod8_desc: 'أدوات ومعدات لصيانة السيارات',
         contact_sub: 'ابقَ على تواصل', contact_title: 'اتصل بنا',
         contact_phone: 'الهاتف / واتساب', contact_email: 'البريد الإلكتروني', contact_address: 'العنوان',
-        contact_hours: 'أوقات العمل', hours_days: 'كل يوم', hours_time: '08:00 – 18:00',
+        contact_hours: 'أوقات العمل', day_monday: 'الإثنين', day_tuesday: 'الثلاثاء', day_wednesday: 'الأربعاء',
+        day_thursday: 'الخميس', day_friday: 'الجمعة', day_saturday: 'السبت', day_sunday: 'الأحد',
+        day_closed: 'مغلق',
         open_maps: 'فتح في خرائط جوجل ←', social_sub: 'ابقَ على اتصال', social_title: 'تابعنا',
         footer_desc: 'زيوت، فلاتر، بطاريات ومعدات السيارات في تلمسان.',
         footer_links: 'روابط', footer_contact: 'اتصل بنا', footer_rights: 'جميع الحقوق محفوظة.',
