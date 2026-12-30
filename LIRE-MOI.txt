@@ -1,7 +1,7 @@
 SWIFT DRIVE - site vitrine indépendant
 
 Ouvrez index.html dans un navigateur pour voir le site.
-Pour l’héberger, envoyez index.html ET le dossier images chez votre hébergeur statique. Gardez les noms et dossiers inchangés.
-Les photos sont incluses localement et ne dépendent pas de Shopify. Les polices utilisent Google Fonts (connexion Internet nécessaire ; police de secours sinon).
+Pour l’héberger chez un autre hébergeur statique, envoyez index.html et style.css. Les photos du site sont intégrées dans index.html.
+Les polices utilisent Google Fonts (connexion Internet nécessaire ; police de secours sinon).
 Ce dossier ne publie pas le site automatiquement. Le lien myshopify.com ne sera pas transféré.
 Les liens téléphone, Google Maps, Instagram et TikTok sont conservés. Aucun panier ou paiement en ligne.
